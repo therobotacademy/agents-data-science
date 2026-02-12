@@ -12,8 +12,8 @@ This repository contains a growing collection of Claude Code agents designed to 
 ## 📋 Available Agents
 
 ### Environment Managers
-- **[Anaconda Auditor](agents/anaconda-auditor.md)** - Comprehensive audit of Anaconda installation, environments, and package health
-- **[Miniconda Auditor](agents/miniconda-auditor.md)** - Lightweight audit for Miniconda setups with environment analysis
+- **[Anaconda Auditor](agents/anaconda/CLAUDE.md)** - Comprehensive audit of Anaconda installation, environments, and package health
+- **[Miniconda Auditor](agents/miniconda/CLAUDE.md)** - Lightweight audit for Miniconda setups with environment analysis
 
 ### Coming Soon
 - Pip dependency analyzer
@@ -46,8 +46,6 @@ This repository contains a growing collection of Claude Code agents designed to 
 .
 ├── README.md
 ├── agents/
-│   ├── anaconda-auditor.md
-│   ├── miniconda-auditor.md
 │   └── [future-agents].md
 ├── templates/
 │   └── agent-template.md
